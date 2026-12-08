@@ -23,4 +23,4 @@ Reading is one of the most common ways for us to consume information. You are le
 
 ## Useful Links
 
-Canvas: TBA
+[Canvas course site](https://canvas.illinois.edu/courses/76910)
