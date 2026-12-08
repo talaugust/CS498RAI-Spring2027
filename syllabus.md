@@ -35,6 +35,21 @@ There is no exam in this course.
 
 We will be using the following grade cutoffs in the class. All grades are final. If you are concerned about your grade, you can always reach out to course staff and get feedback on major assignments like the final project prior to submission.
 
+| Grade | Range |
+|:------|:------|
+| A     | 100% to 93.5% |
+| A-    | < 93.5% to 89.5% |
+| B+    | < 89.5% to 86.5% |
+| B     | < 86.5% to 83.5% |
+| B-    | < 83.5% to 79.5% |
+| C+    | < 79.5% to 76.5% |
+| C     | < 76.5% to 73.5% |
+| C-    | < 73.5% to 69.5% |
+| D+    | < 69.5% to 66.5% |
+| D     | < 66.5% to 63.5% |
+| D-    | < 63.5% to 60.5% |
+| F     | < 60.5% to 0% |
+
 ### Late Policy
 
 Any assignment submitted past the due date will have 5% of the total grade deducted per day that it is late, for a maximum deduction of 50%. Any late assignment that is not turned in by the last day of instruction (May 5, 2027) will receive a 0% unless an extension was agreed upon with me prior to the last day of instruction.
