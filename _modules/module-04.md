@@ -2,7 +2,11 @@
 title: "Module 4: Multimodal Reading"
 ---
 
-Feb 23, 25; Mar 2
+Feb 23
 : Document QA as a foundation; brief RAG introduction
-: Understanding figures, equations, tables; generating alternative representations
-: Multimodal reading interaction studio
+
+Feb 25
+: Understanding figures, equations, and tables; generating alternative representations
+
+Mar 2
+: Design studio: Multimodal reading interaction

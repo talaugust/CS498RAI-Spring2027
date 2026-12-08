@@ -2,6 +2,11 @@
 title: "Module 2: AI Explanations"
 ---
 
-Feb 2, 4, 9
-: Simplification, definitions, analogies, expertise
-: Prompting and in-context learning; explanation interface studio
+Feb 2
+: Simplification, definitions, analogies, and expertise
+
+Feb 4
+: Prompting and in-context learning
+
+Feb 9
+: Design studio: Explanation interface
