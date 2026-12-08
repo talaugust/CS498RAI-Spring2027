@@ -99,13 +99,3 @@ The goal of this course is to think critically about how AI is changing the way 
 - You must **disclose** the use of LMs or coding agents on the assignment.
 
 - When you disclose AI use, also include 2–3 sentences **describing** why you used it, what you used it for, what you found helpful, and any limitations you had to work around.
-
-## University Policies and Resources
-
-### Accessibility and Accommodations
-
-### Mental Health and Wellbeing
-
-### Inclusive Learning Environment
-
-### Academic Support
